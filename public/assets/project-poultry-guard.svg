@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Poultry Guard AI multimodal architecture diagram">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="acc2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g2)" />
+  <g opacity="0.16" stroke="#34d399" stroke-width="1">
+    <circle cx="400" cy="225" r="180" fill="none" />
+    <circle cx="400" cy="225" r="120" fill="none" />
+  </g>
+  <rect x="70" y="92" width="190" height="110" rx="12" fill="#131b2e" stroke="#334155" stroke-width="2" />
+  <text x="165" y="138" text-anchor="middle" fill="#a5b4fc" font-family="monospace" font-size="13">VISION BRANCH</text>
+  <text x="165" y="166" text-anchor="middle" fill="#f1f5f9" font-family="system-ui, sans-serif" font-weight="600" font-size="16">ResNet18 + OpenCV</text>
+  <rect x="70" y="248" width="190" height="110" rx="12" fill="#131b2e" stroke="#334155" stroke-width="2" />
+  <text x="165" y="294" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="13">IOT SENSOR BRANCH</text>
+  <text x="165" y="322" text-anchor="middle" fill="#f1f5f9" font-family="system-ui, sans-serif" font-weight="600" font-size="16">ESP32-CAM + XGBoost</text>
+  <path d="M260 147 L330 205 M260 303 L330 245" stroke="url(#acc2)" stroke-width="2.5" stroke-dasharray="5 4" />
+  <rect x="330" y="165" width="180" height="120" rx="14" fill="#182038" stroke="#6366f1" stroke-width="2" />
+  <text x="420" y="216" text-anchor="middle" fill="#e2e8f0" font-family="system-ui, sans-serif" font-weight="700" font-size="16">Ensemble Fusion</text>
+  <text x="420" y="244" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="12">Probability-Level</text>
+  <path d="M510 225 L560 225" stroke="url(#acc2)" stroke-width="2.5" />
+  <rect x="560" y="135" width="170" height="180" rx="12" fill="#131b2e" stroke="#334155" stroke-width="2" />
+  <text x="645" y="182" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="13">EARLY ALERT</text>
+  <text x="645" y="215" text-anchor="middle" fill="#f1f5f9" font-family="system-ui, sans-serif" font-weight="600" font-size="15">Fowlpox / Coryza</text>
+  <text x="645" y="246" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="12">Flask + React.js</text>
+  <text x="645" y="270" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="12">MySQL + Supabase</text>
+</svg>

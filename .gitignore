@@ -1,0 +1,17 @@
+# Dependencies & build
+node_modules/
+dist/
+dist-ssr/
+
+# Local secrets & env files
+.env
+.env.local
+.env.*.local
+.dev.vars
+.wrangler/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

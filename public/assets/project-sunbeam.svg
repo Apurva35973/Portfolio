@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="SunBeam Online Course Portal diagram">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111629" />
+      <stop offset="100%" stop-color="#0a0d17" />
+    </linearGradient>
+    <linearGradient id="acc1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g1)" />
+  <g opacity="0.18" stroke="#6366f1" stroke-width="1">
+    <path d="M0 90 H800 M0 180 H800 M0 270 H800 M0 360 H800" />
+    <path d="M160 0 V450 M320 0 V450 M480 0 V450 M640 0 V450" />
+  </g>
+  <rect x="88" y="72" width="624" height="306" rx="16" fill="#13192b" stroke="#28324d" stroke-width="2" />
+  <rect x="88" y="72" width="624" height="42" rx="16" fill="#192138" />
+  <circle cx="116" cy="93" r="6" fill="#ef4444" opacity="0.8" />
+  <circle cx="138" cy="93" r="6" fill="#f59e0b" opacity="0.8" />
+  <circle cx="160" cy="93" r="6" fill="#22c55e" opacity="0.8" />
+  <rect x="120" y="140" width="210" height="196" rx="10" fill="#0f1423" stroke="#26314d" />
+  <rect x="140" y="164" width="120" height="12" rx="6" fill="url(#acc1)" />
+  <rect x="140" y="192" width="170" height="10" rx="5" fill="#2c3858" />
+  <rect x="140" y="214" width="150" height="10" rx="5" fill="#2c3858" />
+  <rect x="140" y="246" width="170" height="68" rx="8" fill="#1a2238" stroke="#4f46e5" stroke-opacity="0.5" />
+  <text x="225" y="285" text-anchor="middle" fill="#a5b4fc" font-family="monospace" font-size="14">JWT + RBAC</text>
+  <rect x="356" y="140" width="324" height="90" rx="10" fill="#0f1423" stroke="#26314d" />
+  <text x="380" y="175" fill="#e2e8f0" font-family="system-ui, sans-serif" font-weight="600" font-size="16">Flask REST APIs + MySQL</text>
+  <text x="380" y="204" fill="#94a3b8" font-family="monospace" font-size="13">GET /courses  POST /enroll  PATCH /progress</text>
+  <rect x="356" y="246" width="324" height="90" rx="10" fill="#0f1423" stroke="#26314d" />
+  <text x="380" y="281" fill="#e2e8f0" font-family="system-ui, sans-serif" font-weight="600" font-size="16">React.js Course &amp; Video Portal</text>
+  <rect x="380" y="298" width="240" height="10" rx="5" fill="#1e293b" />
+  <rect x="380" y="298" width="168" height="10" rx="5" fill="url(#acc1)" />
+</svg>

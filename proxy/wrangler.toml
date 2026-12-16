@@ -1,0 +1,7 @@
+name = "apurva-portfolio-gemini-proxy"
+main = "cloudflare-worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Replace with your exact GitHub Pages origin before deploying
+ALLOWED_ORIGIN = "https://apurva35973.github.io"
