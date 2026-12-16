@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Apurva Rajiv Shinde — Backend Developer Portfolio
 
 A high-craft, animated personal portfolio built with **React 18, TypeScript, Vite, Tailwind CSS, Framer Motion, Lenis, and React Three Fiber**, featuring an embedded **Gemini AI assistant** backed by a secure `/api/chat` proxy.
@@ -85,3 +86,7 @@ Because GitHub Pages hosts static files only, deploy `proxy/cloudflare-worker.js
 In **Google AI Studio / Google Cloud Console**:
 - Restrict the key strictly to the **Generative Language API**.
 - Set daily and per-minute **quota caps** to prevent unexpected billing or abuse.
+=======
+# Portfolio
+Personal portfolio built with React, Tailwind CSS and Framer Motion, featuring smooth animations and a Gemini-powered AI chatbot.
+>>>>>>> e759fa1e7486b7174a667e37e051c806afaa70b7
