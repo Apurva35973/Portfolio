@@ -32,7 +32,7 @@ function getCorsHeaders(origin, allowedOrigin) {
 export default {
   async fetch(request, env) {
     const origin = request.headers.get('Origin') || '';
-    const allowedOrigin = env.ALLOWED_ORIGIN || 'https://apurva35973.github.io';
+    const allowedOrigin = env.ALLOWED_ORIGIN || 'https://portfolio.shindeapurva84.workers.dev';
     const corsHeaders = getCorsHeaders(origin, allowedOrigin);
 
     if (request.method === 'OPTIONS') {
